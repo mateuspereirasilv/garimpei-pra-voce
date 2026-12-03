@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Receba achadinhos, ofertas e cupons no seu WhatsApp.">
+  <title>Achadinhos | Ofertas no WhatsApp</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #382337;
+      background: #fff7fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 90% 0%, #f7d8ea, transparent 55%),
+                  radial-gradient(ellipse at 0% 80%, #f2e4f9, transparent 45%);
+    }
+    .container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      align-items: center;
+      gap: clamp(2rem, 6vw, 5rem);
+      min-height: min(740px, 90svh);
+      padding-block: clamp(3.5rem, 9vw, 7rem);
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.45rem, 6.8vw, 5.6rem);
+      line-height: 1.04;
+      letter-spacing: -.06em;
+    }
+    h1 span { color: #9c2f69; font-style: italic; }
+    .intro-block { text-align: center; }
+    .intro { max-width: 34ch; font-size: 1.15rem; line-height: 1.6; margin: 1.5rem auto; }
+    .cta {
+      display: inline-flex;
+      min-height: 64px;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem 1.65rem;
+      border-radius: 1rem;
+      background: #25df75;
+      color: #082e1b;
+      font-size: 1.125rem;
+      font-weight: 850;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 8px 0 #087b40, 0 14px 28px #116e4540;
+      transform-origin: center;
+      animation: pulse 1.2s ease-in-out infinite;
+    }
+    .cta:hover { background: #39eb85; }
+    .cta:focus-visible { outline: 3px solid #9c2f69; outline-offset: 5px; }
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 8px 0 #087b40, 0 14px 28px #116e4540, 0 0 0 0 #1bc86766;
+      }
+      50% {
+        transform: scale(1.075);
+        box-shadow: 0 8px 0 #087b40, 0 14px 28px #116e4540, 0 0 0 9px #1bc86735;
+      }
+    }
+    .showcase {
+      padding: clamp(1.4rem, 5vw, 3.75rem);
+      border: 1px solid #ebbbd6;
+      border-radius: 2.5rem 2.5rem 2.5rem .9rem;
+      background: radial-gradient(circle at 85% 15%, #fbe3f1, transparent 55%),
+                  linear-gradient(145deg, #dca2cc, #efaecb);
+      box-shadow: 0 22px 50px #8d326328;
+    }
+    .preview {
+      background: #fffbfe;
+      padding: 1.25rem;
+      border-radius: 1.35rem;
+      box-shadow: 0 14px 38px #7f336825;
+    }
+    .preview h2 { margin: 0 0 1rem; font-size: 1.2rem; }
+    ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .65rem; }
+    li { padding: .85rem; background: #faecf5; border-radius: .75rem; font-weight: 650; }
+    footer { padding-block: 1.5rem; border-top: 1px solid #eed9e8; }
+    footer p { margin: 0; color: #654d61; text-align: center; }
+    @media (max-width: 720px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: auto;
+        padding-block: 3.5rem 2.75rem;
+      }
+      .cta { width: 100%; }
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.04, 1.09); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container hero">
+    <div class="intro-block">
+      <h1>Garimpe menos.<br><span>Economize mais.</span></h1>
+      <p class="intro">Receba uma seleção de ofertas, cupons e achadinhos direto no seu WhatsApp.</p>
+      <a class="cta" href="https://chat.whatsapp.com/Loqk6YGgkWbA76m3Iw7VQn">Entrar no grupo do WhatsApp</a>
+    </div>
+    <section class="showcase" aria-labelledby="conteudo-do-grupo">
+      <div class="preview">
+        <h2 id="conteudo-do-grupo">O que você encontra no grupo</h2>
+        <ul>
+          <li>🏠 Achadinhos para casa e dia a dia</li>
+          <li>🏷️ Cupons para economizar nas compras</li>
+          <li>🛍️ Ofertas de lojas online</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container"><p>Preços e disponibilidade podem mudar a qualquer momento.</p></div></footer>
+</body>
+</html>
