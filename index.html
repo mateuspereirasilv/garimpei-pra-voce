@@ -5,6 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Receba achadinhos, ofertas e cupons no seu WhatsApp.">
   <title>Achadinhos | Ofertas no WhatsApp</title>
+  <script>
+    !function(f,b,e,v,n,t,s) {
+      if (f.fbq) return;
+      n = f.fbq = function() {
+        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+      };
+      if (!f._fbq) f._fbq = n;
+      n.push = n;
+      n.loaded = true;
+      n.version = '2.0';
+      n.queue = [];
+      t = b.createElement(e);
+      t.async = true;
+      t.src = v;
+      s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s);
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2417364002374339');
+    fbq('track', 'PageView');
+  </script>
   <style>
     :root {
       color-scheme: light;
@@ -100,11 +120,12 @@
   </style>
 </head>
 <body>
+  <noscript><img alt="" width="1" height="1" style="display:none" src="https://www.facebook.com/tr?id=2417364002374339&amp;ev=PageView&amp;noscript=1"></noscript>
   <main class="container hero">
     <div class="intro-block">
       <h1>Garimpe menos.<br><span>Economize mais.</span></h1>
       <p class="intro">Receba uma seleção de ofertas, cupons e achadinhos direto no seu WhatsApp.</p>
-      <a class="cta" href="https://chat.whatsapp.com/Loqk6YGgkWbA76m3Iw7VQn">Entrar no grupo do WhatsApp</a>
+      <a class="cta" id="join-whatsapp" href="https://chat.whatsapp.com/Loqk6YGgkWbA76m3Iw7VQn" target="_blank" rel="noopener">Entrar no grupo do WhatsApp</a>
     </div>
     <section class="showcase" aria-labelledby="conteudo-do-grupo">
       <div class="preview">
@@ -118,5 +139,12 @@
     </section>
   </main>
   <footer><div class="container"><p>Preços e disponibilidade podem mudar a qualquer momento.</p></div></footer>
+  <script>
+    document.getElementById('join-whatsapp').addEventListener('click', () => {
+      if (typeof window.fbq === 'function') {
+        window.fbq('track', 'Lead');
+      }
+    });
+  </script>
 </body>
 </html>
